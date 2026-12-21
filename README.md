@@ -66,7 +66,7 @@ The project is being designed with people in mind who are often underserved by m
 
 Glimmer is not a doctor, therapist, or lawyer, and it does not claim to be one. See [Privacy and safety](#privacy-and-safety).
 
----
+<img src="docs/assets/readme/section-divider.gif" width="100%" alt=""/>
 
 ## Features
 
@@ -166,7 +166,7 @@ Anyone can create companions using [GlimmerSoul](#glimmersoul-format).
 | **Linux** | Planned | Similar to Windows, starting with common desktop environments |
 | **iOS / macOS** | Later | Planned after Android, Windows, and Linux. Apple platforms restrict floating overlays and background access, so the experience will differ. |
 
----
+<img src="docs/assets/readme/section-divider.gif" width="100%" alt=""/>
 
 ## Architecture
 
@@ -302,7 +302,7 @@ Glimmer is **designed around GDPR-style principles** and aims to follow privacy 
 
 An independent oversight board is a long-term goal, not an existing body.
 
----
+<img src="docs/assets/readme/section-divider.gif" width="100%" alt=""/>
 
 ## Roadmap
 
