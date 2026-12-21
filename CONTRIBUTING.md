@@ -17,7 +17,7 @@ All contributions must align with this vision.
 1. Open an issue first for significant changes.
 2. Keep pull requests focused and well-described.
 3. Follow Kotlin + Jetpack Compose best practices.
-4. Prioritize battery life, compatibility (Android 8+), and privacy.
+4. Prioritize battery life, compatibility (Android 15+; API 35 or later), and privacy.
 5. Document any new system clearly.
 
 ## Priority Areas
