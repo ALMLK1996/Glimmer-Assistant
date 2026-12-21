@@ -221,11 +221,11 @@ glimmer/
 **Prerequisites:** Android Studio Jellyfish or newer, Android SDK 35+, JDK 17+, and a device or emulator running Android 15+.
 
 ```bash
-git clone https://github.com/glimmer-ai/glimmer.git
-cd glimmer/android
-./gradlew assembleDebug
-./gradlew installDebug
+git clone https://github.com/ALMLK1996/Glimmer-Assistant.git
+cd Glimmer-Assistant
 ```
+
+Open the repository root in Android Studio, allow Gradle sync to finish, then run the `:app:assembleDebug` task. To install the debug build on a connected device, run `:app:installDebug`.
 
 On first launch:
 
