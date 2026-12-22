@@ -42,5 +42,5 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics:1.7.0")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
-    implementation("com.jakewharton.timber:timber:5.1.0")
+    implementation("com.jakewharton.timber:timber:5.0.1")
 }
