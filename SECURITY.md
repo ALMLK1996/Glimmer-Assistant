@@ -153,8 +153,8 @@ Upon receiving a vulnerability report, we will:
 ## Compliance & Standards
 
 - **OWASP Top 10 Mobile** compliance
-- **GDPR** compliant (privacy by design)
-- **CCPA** and regional data protection laws
+- **GDPR** and **CCPA**: privacy-by-design goals; independent legal review has not yet been carried out
+- **Regional data protection laws**: applicability and compliance require legal review
 - **PCI DSS** considerations (if handling payments)
 - **Google Play Security & Privacy Standards**
 
