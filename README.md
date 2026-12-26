@@ -192,12 +192,12 @@ Glimmer uses a **hybrid** design:
 
 ```
 glimmer/
-├── android/      # Kotlin app (overlay, tasks, voice)
-├── desktop/      # Windows and Linux app (planned)
-├── shared/       # AI bindings (llama.cpp, Whisper.cpp), Soul parser, language detection
-├── souls/        # Built-in and community companions
-├── docs/         # Architecture, plugin API, Soul format, privacy
-└── skins/
+├── app/
+├── core/
+├── overlay/
+├── character/
+├── data/
+└── docs/
 ```
 
 ### Tech stack
