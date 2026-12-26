@@ -1,10 +1,12 @@
+> **Prototype status:** The security controls, testing practices, response and support timelines, and standards listed below are goals or proposals, not verified capabilities, certifications, or guaranteed commitments. Review the source before relying on them. The repository does not include a Gradle Wrapper; the dependency commands below are not available as written.
+
 # 🔒 Security Policy
 
 ## Reporting Security Vulnerabilities
 
 If you discover a security vulnerability in Glimmer AI, please do **NOT** open a public GitHub issue. Instead, report it responsibly by emailing:
 
-📧 **security@glimmerai.dev** (or your designated security contact)
+📧 **[almlkb028@protonmail.com](mailto:almlkb028@protonmail.com)**
 
 ### Report Should Include:
 1. **Description** of the vulnerability
@@ -153,8 +155,8 @@ Upon receiving a vulnerability report, we will:
 ## Compliance & Standards
 
 - **OWASP Top 10 Mobile** compliance
-- **GDPR** compliant (privacy by design)
-- **CCPA** and regional data protection laws
+- **GDPR** and **CCPA**: privacy-by-design goals; independent legal review has not yet been carried out
+- **Regional data protection laws**: applicability and compliance require legal review
 - **PCI DSS** considerations (if handling payments)
 - **Google Play Security & Privacy Standards**
 
@@ -189,8 +191,8 @@ Upon receiving a vulnerability report, we will:
 ## Questions & Support
 
 For security-related questions:
-- 📧 Email: `security@glimmerai.dev`
-- 🔗 GitHub Discussions: [Security Category](https://github.com/ALMLK1996/Glimmer-Assistant-/discussions)
+- 📧 Email: `almlkb028@protonmail.com`
+
 
 ---
 
