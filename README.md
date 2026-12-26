@@ -44,7 +44,7 @@ Accessibility access is sensitive. The current service listens to selected globa
 ### Requirements
 
 - Android Studio with Android Gradle Plugin 8.5.2 support
-- JDK 17 or newer
+- JDK 17 or 21 for running Gradle 8.7 (also select it as the Gradle JDK in Android Studio). Java 22 requires Gradle 8.8 or later to run Gradle; see the [Gradle compatibility matrix](https://docs.gradle.org/current/userguide/compatibility.html#java_runtime).
 - Android SDK Platform 35 and a device or emulator running Android 15 / API 35 or newer
 
 ### Build
