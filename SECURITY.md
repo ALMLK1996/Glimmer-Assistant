@@ -189,7 +189,7 @@ Upon receiving a vulnerability report, we will:
 ## Questions & Support
 
 For security-related questions:
-- 📧 Email: `security@glimmerai.dev`
+- 📧 Email: `almlkb028@protonmail.com`
 - 🔗 GitHub Discussions: [Security Category](https://github.com/ALMLK1996/Glimmer-Assistant-/discussions)
 
 ---
