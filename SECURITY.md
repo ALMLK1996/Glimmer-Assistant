@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability in Glimmer AI, please do **NOT** open a public GitHub issue. Instead, report it responsibly by emailing:
 
-📧 **security@glimmerai.dev** (or your designated security contact)
+📧 **[almlkb028@protonmail.com](mailto:almlkb028@protonmail.com)**
 
 ### Report Should Include:
 1. **Description** of the vulnerability
