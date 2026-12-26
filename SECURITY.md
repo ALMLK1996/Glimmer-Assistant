@@ -1,3 +1,5 @@
+> **Prototype status:** The security controls, testing practices, response and support timelines, and standards listed below are goals or proposals, not verified capabilities, certifications, or guaranteed commitments. Review the source before relying on them. The repository does not include a Gradle Wrapper; the dependency commands below are not available as written.
+
 # 🔒 Security Policy
 
 ## Reporting Security Vulnerabilities
@@ -190,7 +192,7 @@ Upon receiving a vulnerability report, we will:
 
 For security-related questions:
 - 📧 Email: `almlkb028@protonmail.com`
-- 🔗 GitHub Discussions: [Security Category](https://github.com/ALMLK1996/Glimmer-Assistant-/discussions)
+
 
 ---
 
