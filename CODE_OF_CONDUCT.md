@@ -23,4 +23,4 @@ This applies to GitHub issues, pull requests, discussions, and any other spaces 
 
 To report a code of conduct concern privately, email [almlkb028@protonmail.com](mailto:almlkb028@protonmail.com) and identify it as a conduct report.
 
-Security vulnerabilities should be reported separately and identified as security reports.
+Security vulnerabilities should be reported separately to [almlkb028@protonmail.com](mailto:almlkb028@protonmail.com) and identified as security reports.
